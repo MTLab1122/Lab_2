@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+
+// In This line we print name
+
+  cout << "Name: Muhammad Talha"<<endl;
+
+/* In these other lines we put
+   Roll No,
+   Course,
+   Semester   */
+   
+  cout << "Roll No: 24452"<<endl;	
+  cout << "Course: Software Construction"<<endl;
+  cout << "Semester: 5th"<<endl;
+  return 0;
+}
+
